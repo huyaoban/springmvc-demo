@@ -30,6 +30,7 @@
 		<module>demo14</module>
 		<module>demo15</module>
 		<module>demo16</module>
+		<module>demo17</module>
     </modules>
 	
 	<build>
