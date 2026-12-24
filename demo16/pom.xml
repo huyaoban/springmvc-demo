@@ -38,6 +38,13 @@
             <artifactId>spring-webmvc</artifactId>
             <version>${spring.version}</version>
         </dependency>
+        <!-- 仅测试使用：MockMvc 单元测试（test 作用域，不进入 WAR） -->
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-test</artifactId>
+            <version>${spring.version}</version>
+            <scope>test</scope>
+        </dependency>
         
 		<!-- 引入jackson，springmvc restful需要用到来转换消息体为json,jackson的包放到类路径下后，该特性自动开启 -->
         <dependency>
